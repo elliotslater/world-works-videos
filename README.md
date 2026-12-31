@@ -6,7 +6,7 @@ A Claude skill for creating clear, engaging explainer videos about how the world
 
 - `world-works-videos/SKILL.md` — the Claude skill instructions, examples, and output formats.
 
-The skill helps Claude create accurate, accessible video concepts with timed narration, visual direction, on-screen text, and prompts for video-generation tools. It does not render video by itself; actual video creation requires a video-generation tool.
+The skill researches factual topics on the web when browsing is available, compares candidate facts and sources, and uses the most reliable and useful findings in the video. It helps create timed narration, visual direction, on-screen text, and prompts for video-generation tools. It does not render video by itself; actual video creation requires a video-generation tool.
 
 ## Install in Claude
 

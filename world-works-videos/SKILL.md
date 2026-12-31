@@ -17,13 +17,24 @@ This skill creates video plans, scripts, storyboards, and prompts. Do not claim 
 - Structure: begin with a compelling question or surprising everyday observation, explain the mechanism in a logical sequence, then end with a memorable takeaway.
 - Prefer concrete examples, visual analogies, and plain language. Define necessary technical terms.
 
+## Research and fact selection
+
+For factual explainer videos, research the topic on the web before writing, unless the user asks not to. Use an available web-search or browsing tool; never claim to have searched if no such tool is available. If browsing is unavailable, say so plainly and ask whether the user wants a draft based on general knowledge or can provide sources.
+
+1. Search targeted questions about the topic's core mechanism, important context, and any likely misconception. Look for sources with direct evidence, such as primary research, official data, standards, or expert institutions. Use reputable secondary sources to add context.
+2. Gather candidate facts from multiple sources. Prefer independent corroboration for important claims; don't treat many copies of one claim as independent evidence. For time-sensitive claims, check publication dates and favor current authoritative sources.
+3. Compare candidate facts for evidence quality, source reliability, relevance to the video's main question, clarity for the intended audience, and how well each can be shown visually. Favor facts that explain the mechanism or correct a meaningful misconception. Exclude weak, redundant, tangential, or sensational claims, even if they sound entertaining.
+4. Select only the strongest facts that fit the requested length. For a 60–90 second video, usually use about 3–5 core facts; use fewer when the topic is simple. Keep necessary caveats and explain disagreements instead of hiding them.
+5. Build the selected facts directly into the narration and map each to a visual beat. Do not add a claim to the script unless the research supports it. Keep analogies clearly recognizable as analogies, not literal explanations.
+6. Include a short **Sources** list with source names, links, and the key claim each supports. Place citations next to relevant script beats when that makes verification easier. Never invent sources, links, quotations, or certainty.
+
 ## Workflow
 
 1. Identify the topic, audience, platform or format, and requested length from the user's prompt. Ask only if a missing detail would substantially change the result; otherwise use the defaults.
-2. Explain the core mechanism accurately before writing the script. Keep important nuance, and distinguish established facts from uncertainty or simplified analogy.
-3. Break the explanation into visual beats. Every beat should add information, not merely repeat the narration.
-4. Write concise narration with natural spoken rhythm. Avoid unsupported statistics, invented quotations, and misleading claims.
-5. If research tools or source material are available and the topic needs verification, check claims against reliable sources. Cite sources when requested or when appropriate; never invent citations.
+2. Research factual claims and select the most reliable, relevant, and explainable facts using the research process above.
+3. Explain the core mechanism accurately before writing the script. Keep important nuance, and distinguish established facts from uncertainty or simplified analogy.
+4. Break the explanation into visual beats. Every beat should add information, not merely repeat the narration.
+5. Write concise narration with natural spoken rhythm. Avoid unsupported statistics, invented quotations, and misleading claims.
 6. Deliver in the format best suited to the request. If the user asks for an actual video, provide the script/storyboard or a video-generation prompt unless a rendering tool is available.
 
 ## Default deliverable
@@ -35,8 +46,9 @@ For a general request to make a video, provide:
 3. **Visual direction** for each beat, including suggested motion or transitions
 4. **On-screen text** only where it helps comprehension
 5. **Closing takeaway**
+6. **Sources** supporting the selected factual claims
 
-Keep narration and visual directions clearly separate. Timing is approximate; make the script fit the requested duration when one is given.
+Keep narration and visual directions clearly separate. Timing is approximate; make the script fit the requested duration when one is given. If the user asks only for brainstorming or a fictional video, adapt the deliverable and don't imply factual web research was done.
 
 ## Video-generation prompt
 
@@ -77,3 +89,5 @@ Assistant:
 **Visual:** Return to the sky; a small sunlight-and-air diagram appears beside it, then fades.
 
 **Closing takeaway:** Air scatters blue sunlight across the sky.
+
+**Sources:** In a real response, list the web sources checked and the claims each one supports; don't invent citations.
